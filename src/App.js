@@ -63,9 +63,9 @@ class App extends Component{
               <Song
                 key={song.id}
                 title={song.title}
+                albumCover={song.albumCover}
                 artist={song.artist}
                 duration={song.duration}
-                albumCover={song.albumCover}
                 />
             ))}
           </main>
