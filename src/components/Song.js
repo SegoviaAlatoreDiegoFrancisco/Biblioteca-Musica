@@ -6,7 +6,7 @@ class Song extends Component{
         const {title,albumCover,artist,duration} = this.props;
         return(
             <article className="content-section__card">
-                <h2>{title}</h2>
+                <h3>{title}</h3>
                 <img 
                 src={albumCover}
                 alt={`Portada del album ${title}`}/>
