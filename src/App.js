@@ -15,7 +15,7 @@ class App extends Component{
                 title:"Spaceship",
                 artist:"Water From Your Eyes",
                 duration: "4:50",
-                albumCover:"https://i9.ytimg.com/s_p/OLAK5uy_mdBlVagOQTeIVc_W1yypf3cm8Sgj1TLnM/sddefault.jpg?sqp=COzE8tgGir7X7AMICNTTrMQGEAE=&rs=AOn4CLDY112mvfu99HuOUNm9QXSd9Roq8g&v=1753950676"
+                albumCover:"https://th.bing.com/th/id/OIP.3XnH4BURTOAMNttyAZH0GQAAAA?w=200&h=200&c=10&o=6&pid=genserp&rm=2"
             },
             {
                 id:2,

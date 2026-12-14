@@ -107,7 +107,7 @@ body{
     border-radius: 12px;
     transition: transform 160ms ease, border-color 160ms ease;
     
-    h2{
+    h3{
         margin:0 0 0.5rem;
         font-size:1.1rem;
     }
